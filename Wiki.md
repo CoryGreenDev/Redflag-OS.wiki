@@ -20,13 +20,19 @@ Step 4) Type out these commands in order.
 
 ----------------------------------------
 Part 1 Commands:
+
 debug
+
 n boot.bin
+
 l 0
+
 w 0 0 0 1
+
 quit
 
 Part 2 Commands:
+
 kernel.bin copy a:\kernel.bin
 
 That's it! Reboot and enjoy
