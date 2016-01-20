@@ -1,3 +1,4 @@
-Welcome to the Redflag-OS wiki!
+# Welcome to the Redflag-OS wiki!
 
-For install help vist the Wiki page.
+
+Install Help: [https://github.com/CoryGreenDev/Redflag-OS/wiki/Install-Help](https://github.com/CoryGreenDev/Redflag-OS/wiki/Install-Help)
