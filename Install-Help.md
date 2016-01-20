@@ -1,4 +1,4 @@
-# **Welcome to the Redflag-OS Install wikipedia.**
+# **Welcome to the Redflag-OS Install Wiki**
 
 
 Thank you for checking the OS.
