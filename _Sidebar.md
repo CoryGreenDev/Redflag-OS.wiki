@@ -1,4 +1,6 @@
-All code was either created or first created by Mike and his Crew.
+Distro of OPenSUSE 13.2
+
+Created by Cory Green.
 
 
-All Rights are his.
+(MikeOS clone is DEPRECIATED) 
