@@ -22,7 +22,7 @@ Download it and burn it to a disc.
 
 2) Insert the disk into the computer. (In a VM, just attach the ISO file.) (If you do not have a disk, you can try a ISO to USB Tool for OPenSUSE 13.2)
 
-3) When loading it will display text on the boot up screen. Go down to Install to Hard Disk Drive, and then wait for the GNU/Linux kernel to load.
+3) When loading it will display text on the boot up screen. Press enter and then wait for the GNU/Linux kernel to load.
 
 (WARNING: If the screen goes black, this is just it booting, like I said it takes around 5 minutes to load.)
 
